@@ -1,0 +1,6 @@
+{
+  "id": "github-issues",
+  "name": "GitHub Issues",
+  "version": "1.0.0",
+  "description": "List repository issues, filter by label, open in browser. Read-only. Requires GitHub token in Settings."
+}
